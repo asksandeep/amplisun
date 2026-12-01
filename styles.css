@@ -5,7 +5,7 @@
   --ink-2: #26405A;
   --muted: #3C556F;
   --muted-2: #4A6078;
-  --bg: #fdf1e5;
+  --bg: #fbf9f6;
   --card: #FFFFFF;
   --line: #DCE6F2;
   --line-2: #B9CCE3;
@@ -156,7 +156,7 @@ input[type="range"] { width: 100%; accent-color: var(--amber); }
 
 
 
-.nx { position: relative; overflow: hidden; background: linear-gradient(135deg, #ffd6b1 0%, #ffcda2 100%); padding: 50px 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
+.nx { position: relative; overflow: hidden; background: linear-gradient(135deg, #fde6d2 0%, #fde6d2 100%); padding: 50px 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
 .nx-glow { position: absolute; right: -90px; top: -90px; width: 320px; height: 320px; border-radius: 50%; background: radial-gradient(circle, rgba(245, 165, 36, 0.40) 0%, rgba(245, 165, 36, 0) 68%); pointer-events: none; display:none; }
 .nx-copy { position: relative; flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
 .nx-copy h2 { font-size: 38px; }
